@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "allyward": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "allyward@1.0.0",
+        "mcp"
+      ]
+    }
+  }
+}
